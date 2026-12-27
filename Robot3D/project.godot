@@ -1,0 +1,20 @@
+; Pious Mini-Bot dedicated renderer proof of concept
+config_version=5
+[application]
+config/name="Pious Mini-Bot | Animation Lab"
+run/main_scene="res://ModelLab.tscn"
+config/features=PackedStringArray("4.8","C#","GL Compatibility")
+[display]
+window/size/viewport_width=240
+window/size/viewport_height=240
+window/size/window_width_override=240
+window/size/window_height_override=240
+window/size/transparent=true
+window/per_pixel_transparency/allowed=true
+[dotnet]
+project/assembly_name="MiniBot.Rendering"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0,0,0,0)
+

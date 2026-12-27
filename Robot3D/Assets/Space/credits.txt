@@ -1,0 +1,8 @@
+Earth: NASA GSFC / Reto Stockli, Robert Simmon; https://science.nasa.gov/resource/blue-marble/
+Moon: NASA/GSFC/Arizona State University; https://science.nasa.gov/resource/lunar-near-side-2/
+Sun: NASA/SDO HMI, NASA Scientific Visualization Studio; https://science.nasa.gov/svs/sdohmi-continuum-full-disk-view-april-7-2010/
+Display is artistic, not a live astronomical simulation.Hubble: NASA, https://science.nasa.gov/image-detail/27410491494-4015f1d3af-o/
+Saturn: NASA/JPL/Space Science Institute, https://science.nasa.gov/photojournal/blinding-saturn/
+Rocket and comet: original illustrations.
+Rotating Earth globe texture: NASA Scientific Visualization Studio, https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/
+Rocket: NASA Apollo 17 launch photo, https://www.nasa.gov/image-article/apollo-17-launch/

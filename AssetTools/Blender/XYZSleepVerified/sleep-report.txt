@@ -1,0 +1,26 @@
+sleep seconds=0 XYZ=0,0,-78 alpha=8436 bounds=26,41,166,147 clipped=False
+sleep seconds=7.5 XYZ=74.1,56,-29.6 alpha=6716 bounds=27,51,165,133 clipped=False
+sleep seconds=15 XYZ=135.1,106.4,15.3 alpha=5079 bounds=46,43,153,152 clipped=False
+sleep seconds=22.5 XYZ=172.1,146.3,53.3 alpha=7726 bounds=45,31,161,160 clipped=False
+sleep seconds=30 XYZ=178.5,171.7,81.6 alpha=8510 bounds=33,48,173,150 clipped=False
+sleep seconds=37.5 XYZ=153.3,180,98.1 alpha=8162 bounds=37,45,165,146 clipped=False
+sleep seconds=45 XYZ=100.8,170.5,101.6 alpha=4244 bounds=67,49,145,144 clipped=False
+sleep seconds=52.5 XYZ=30.4,144,91.9 alpha=8478 bounds=27,51,166,146 clipped=False
+sleep seconds=60 XYZ=-45.4,103.3,69.7 alpha=5955 bounds=51,41,145,151 clipped=False
+sleep seconds=67.5 XYZ=-113.1,52.4,36.6 alpha=5370 bounds=45,54,154,143 clipped=False
+sleep seconds=75 XYZ=-160.7,-3.8,-5 alpha=8227 bounds=50,29,145,162 clipped=False
+sleep seconds=82.5 XYZ=-179.8,-59.6,-51.9 alpha=6254 bounds=55,31,145,160 clipped=False
+sleep seconds=90 XYZ=-167,-109.5,-100.8 alpha=6557 bounds=49,44,148,148 clipped=False
+sleep seconds=97.5 XYZ=-124.5,-148.5,-148 alpha=7296 bounds=32,45,163,149 clipped=False
+sleep seconds=105 XYZ=-60,-172.8,-190 alpha=6445 bounds=47,51,154,144 clipped=False
+sleep seconds=112.5 XYZ=15.3,-179.9,-223.8 alpha=8329 bounds=35,28,163,161 clipped=False
+sleep seconds=120 XYZ=87.8,-169.2,-246.8 alpha=4641 bounds=62,51,145,141 clipped=False
+sleep seconds=127.5 XYZ=144.7,-141.7,-257.4 alpha=8493 bounds=33,44,174,149 clipped=False
+sleep seconds=135 XYZ=176,-100.2,-254.7 alpha=4559 bounds=63,41,145,150 clipped=False
+sleep seconds=142.5 XYZ=176,-48.7,-239 alpha=6993 bounds=51,34,149,157 clipped=False
+sleep seconds=150 XYZ=144.7,7.6,-211.5 alpha=7972 bounds=39,38,161,166 clipped=False
+sleep seconds=157.5 XYZ=87.8,63.1,-174.1 alpha=5010 bounds=25,55,165,126 clipped=False
+sleep seconds=165 XYZ=15.3,112.4,-129.6 alpha=4962 bounds=69,34,145,160 clipped=False
+sleep seconds=172.5 XYZ=-60,150.6,-81.3 alpha=7993 bounds=38,48,168,145 clipped=False
+sleep seconds=180 XYZ=-124.5,173.8,-32.7 alpha=5947 bounds=56,51,150,147 clipped=False
+SLEEP_ROTATION XYZ continuous multi-axis | 25 samples | CLIPPED 0

@@ -1,0 +1,26 @@
+sleep seconds=0 alpha=8436 bounds=26,41,166,147 clipped=False
+sleep seconds=7.5 alpha=6716 bounds=27,51,165,133 clipped=False
+sleep seconds=15 alpha=5079 bounds=46,43,153,152 clipped=False
+sleep seconds=22.5 alpha=7726 bounds=45,31,161,160 clipped=False
+sleep seconds=30 alpha=8510 bounds=33,48,173,150 clipped=False
+sleep seconds=37.5 alpha=8162 bounds=37,45,165,146 clipped=False
+sleep seconds=45 alpha=4244 bounds=67,49,145,144 clipped=False
+sleep seconds=52.5 alpha=8478 bounds=27,51,166,146 clipped=False
+sleep seconds=60 alpha=5955 bounds=51,41,145,151 clipped=False
+sleep seconds=67.5 alpha=5370 bounds=45,54,154,143 clipped=False
+sleep seconds=75 alpha=8227 bounds=50,29,145,162 clipped=False
+sleep seconds=82.5 alpha=6254 bounds=55,31,145,160 clipped=False
+sleep seconds=90 alpha=6557 bounds=49,44,148,148 clipped=False
+sleep seconds=97.5 alpha=7296 bounds=32,45,163,149 clipped=False
+sleep seconds=105 alpha=6445 bounds=47,51,154,144 clipped=False
+sleep seconds=112.5 alpha=8329 bounds=35,28,163,161 clipped=False
+sleep seconds=120 alpha=4641 bounds=62,51,145,141 clipped=False
+sleep seconds=127.5 alpha=8493 bounds=33,44,174,149 clipped=False
+sleep seconds=135 alpha=4559 bounds=63,41,145,150 clipped=False
+sleep seconds=142.5 alpha=6993 bounds=51,34,149,157 clipped=False
+sleep seconds=150 alpha=7972 bounds=39,38,161,166 clipped=False
+sleep seconds=157.5 alpha=5010 bounds=25,55,165,126 clipped=False
+sleep seconds=165 alpha=4962 bounds=69,34,145,160 clipped=False
+sleep seconds=172.5 alpha=7993 bounds=38,48,168,145 clipped=False
+sleep seconds=180 alpha=5947 bounds=56,51,150,147 clipped=False
+SLEEP_ROTATION XYZ continuous multi-axis | 25 samples | CLIPPED 0

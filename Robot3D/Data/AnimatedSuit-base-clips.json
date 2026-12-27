@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "clip": "A001_NormalWalking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 2,
+    "clip": "A002_SlowWalking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 3,
+    "clip": "A003_Running",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 4,
+    "clip": "A004_Sprinting",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 5,
+    "clip": "A005_TiptoeWalking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 6,
+    "clip": "A006_BackwardWalking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 7,
+    "clip": "A007_SidewaysWalking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 8,
+    "clip": "A008_Jumping",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 9,
+    "clip": "A009_HappyJumping",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 10,
+    "clip": "A010_Skipping",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 15,
+    "clip": "A015_Stretching",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 16,
+    "clip": "A016_FlyingKiss",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 17,
+    "clip": "A017_HandHeart",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 21,
+    "clip": "A021_Hugging",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 23,
+    "clip": "A023_Winking",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 24,
+    "clip": "A024_Laughing",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 38,
+    "clip": "A038_Sleeping",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 39,
+    "clip": "A039_WakingUp",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 40,
+    "clip": "A040_Yawning",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 57,
+    "clip": "A057_Meditation",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 58,
+    "clip": "A058_HipHopDancing",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 85,
+    "clip": "A085_AntiGravityFloating",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  },
+  {
+    "id": 99,
+    "clip": "A099_Celebrating",
+    "status": "Base skeletal clip generated; visual and prop validation pending"
+  }
+]

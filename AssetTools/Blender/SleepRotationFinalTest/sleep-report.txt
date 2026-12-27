@@ -1,0 +1,14 @@
+sleep angle=0 alpha=8436 bounds=26,41,166,147 clipped=False
+sleep angle=30 alpha=8049 bounds=30,42,161,147 clipped=False
+sleep angle=60 alpha=6414 bounds=50,42,146,147 clipped=False
+sleep angle=90 alpha=4285 bounds=72,42,145,147 clipped=False
+sleep angle=120 alpha=5870 bounds=53,42,145,148 clipped=False
+sleep angle=150 alpha=7869 bounds=38,42,160,148 clipped=False
+sleep angle=180 alpha=8468 bounds=33,43,173,148 clipped=False
+sleep angle=210 alpha=8047 bounds=39,43,169,149 clipped=False
+sleep angle=240 alpha=6412 bounds=53,43,149,149 clipped=False
+sleep angle=270 alpha=4296 bounds=70,43,145,149 clipped=False
+sleep angle=300 alpha=5830 bounds=62,43,146,149 clipped=False
+sleep angle=330 alpha=7809 bounds=39,43,161,149 clipped=False
+sleep angle=360 alpha=8433 bounds=26,43,166,149 clipped=False
+SLEEP_ROTATION 360 / 36sec | 13 samples | CLIPPED 0

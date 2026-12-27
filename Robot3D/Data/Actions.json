@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "name": "Normal walking",
+    "behavior": "Natural alternating arm and leg movement",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 2,
+    "name": "Slow walking",
+    "behavior": "Relaxed steps with gentle head movement",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 3,
+    "name": "Running",
+    "behavior": "Coordinated arms, knees and forward body lean",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 4,
+    "name": "Sprinting",
+    "behavior": "Faster athletic running posture",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 5,
+    "name": "Tiptoe walking",
+    "behavior": "Quiet steps with raised heels",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 6,
+    "name": "Backward walking",
+    "behavior": "Looks behind while stepping backward",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 7,
+    "name": "Sideways walking",
+    "behavior": "Natural lateral stepping",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 8,
+    "name": "Jumping",
+    "behavior": "Knee compression, takeoff and soft landing",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 9,
+    "name": "Happy jumping",
+    "behavior": "Both hands raised with joyful expression",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 10,
+    "name": "Skipping",
+    "behavior": "Alternating playful hopping",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 11,
+    "name": "Crawling",
+    "behavior": "Coordinated hands and knees",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 12,
+    "name": "Rolling",
+    "behavior": "Controlled full-body roll",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 13,
+    "name": "Cartwheel",
+    "behavior": "Proper hand and foot placement",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 14,
+    "name": "Backflip",
+    "behavior": "Anticipation, rotation and balanced landing",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 15,
+    "name": "Stretching",
+    "behavior": "Arms, legs, neck and torso stretching",
+    "category": "Physical",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 16,
+    "name": "Flying kiss",
+    "behavior": "Hand touches mouth and releases floating hearts",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 17,
+    "name": "Hand heart",
+    "behavior": "Both hands form a heart shape",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 18,
+    "name": "Finger heart",
+    "behavior": "Thumb and index finger form a tiny heart",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 19,
+    "name": "Saying I love you",
+    "behavior": "Expressive mouth, hand gesture and floating text",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 20,
+    "name": "Romantic proposal",
+    "behavior": "Kneels and presents a glowing flower or ring",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 21,
+    "name": "Hugging",
+    "behavior": "Opens both arms and performs a virtual hug",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 22,
+    "name": "Blushing",
+    "behavior": "Pink cheeks, shy eyes and lowered head",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 23,
+    "name": "Winking",
+    "behavior": "One eye closes with a playful smile",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 24,
+    "name": "Laughing",
+    "behavior": "Shoulder movement and animated happy eyes",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 25,
+    "name": "Crying",
+    "behavior": "Sad eyes, gentle tears and emotional posture",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 26,
+    "name": "Playful anger",
+    "behavior": "Folded arms and funny red facial expression",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 27,
+    "name": "Surprised reaction",
+    "behavior": "Wide eyes, raised arms and backward movement",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 28,
+    "name": "Shy hiding",
+    "behavior": "Covers face with both hands and peeks through",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 29,
+    "name": "Heart shower",
+    "behavior": "Releases multiple floating 3D hearts",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 30,
+    "name": "Catching hearts",
+    "behavior": "Reaches for floating hearts and hugs them",
+    "category": "Emotion",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 31,
+    "name": "Drinking water",
+    "behavior": "Picks up bottle, tilts head and drinks",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 32,
+    "name": "Drinking milk",
+    "behavior": "Uses a baby milk bottle with cute expressions",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 33,
+    "name": "Drinking coffee",
+    "behavior": "Holds a steaming cup and slowly sips",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 34,
+    "name": "Eating pizza",
+    "behavior": "Holds a slice and takes animated bites",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 35,
+    "name": "Eating ice cream",
+    "behavior": "Licks ice cream with happy eyes",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 36,
+    "name": "Eating a burger",
+    "behavior": "Holds burger using both hands",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 37,
+    "name": "Eating noodles",
+    "behavior": "Uses chopsticks or fork naturally",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 38,
+    "name": "Sleeping",
+    "behavior": "Lies down, closes eyes and displays floating Z symbols",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 39,
+    "name": "Waking up",
+    "behavior": "Opens eyes slowly, yawns and stretches",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 40,
+    "name": "Yawning",
+    "behavior": "Mouth opens while hand covers face",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 41,
+    "name": "Brushing teeth",
+    "behavior": "Holds toothbrush and moves wrist",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 42,
+    "name": "Taking a shower",
+    "behavior": "Uses miniature shower with water particles",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 43,
+    "name": "Reading a book",
+    "behavior": "Holds book, tracks text and turns pages",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 44,
+    "name": "Writing",
+    "behavior": "Holds pen and writes on a miniature notebook",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 45,
+    "name": "Drawing",
+    "behavior": "Creates animated drawings on a floating canvas",
+    "category": "Daily life",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 46,
+    "name": "Cricket batting",
+    "behavior": "Holds bat, swings and hits a miniature ball",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 47,
+    "name": "Cricket bowling",
+    "behavior": "Performs a coordinated bowling action",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 48,
+    "name": "Football dribbling",
+    "behavior": "Controls ball with alternating feet",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 49,
+    "name": "Football shooting",
+    "behavior": "Kicks ball toward a miniature goal",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 50,
+    "name": "Basketball dribbling",
+    "behavior": "Repeated hand-to-ball interaction",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 51,
+    "name": "Basketball shooting",
+    "behavior": "Jumps and throws ball toward a hoop",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 52,
+    "name": "Tennis",
+    "behavior": "Swings racket with proper body rotation",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 53,
+    "name": "Swimming",
+    "behavior": "Coordinated arm strokes and leg kicks",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 54,
+    "name": "Boxing practice",
+    "behavior": "Playful punches against a miniature punching bag",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 55,
+    "name": "Weightlifting",
+    "behavior": "Lifts tiny dumbbells with realistic effort",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 56,
+    "name": "Yoga",
+    "behavior": "Performs balanced stretching poses",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 57,
+    "name": "Meditation",
+    "behavior": "Sits cross-legged with calm energy particles",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 58,
+    "name": "Hip-hop dancing",
+    "behavior": "Coordinated rhythmic body movements",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 59,
+    "name": "Moonwalking",
+    "behavior": "Smooth backward dance with foot contact",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 60,
+    "name": "Breakdancing",
+    "behavior": "Controlled spins and floor-based dance movements",
+    "category": "Sports",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 61,
+    "name": "Rocket flight",
+    "behavior": "Deploys rocket thrusters and flies with glowing exhaust",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 62,
+    "name": "Jetpack flight",
+    "behavior": "Launches vertically and follows a curved flight path",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 63,
+    "name": "Superman flight",
+    "behavior": "Horizontal flight with extended arms",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 64,
+    "name": "Helicopter travel",
+    "behavior": "Pilots a miniature futuristic helicopter",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 65,
+    "name": "UFO travel",
+    "behavior": "Enters a small flying saucer and travels",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 66,
+    "name": "Car driving",
+    "behavior": "Enters a miniature car and drives across the desktop",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 67,
+    "name": "Sports car driving",
+    "behavior": "Drives a futuristic miniature racing car",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 68,
+    "name": "Motorcycle riding",
+    "behavior": "Leans naturally while turning",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 69,
+    "name": "Bicycle riding",
+    "behavior": "Pedals with coordinated leg movement",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 70,
+    "name": "Skateboarding",
+    "behavior": "Pushes off and balances on a skateboard",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 71,
+    "name": "Hoverboard riding",
+    "behavior": "Floats on an illuminated hoverboard",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 72,
+    "name": "Parachute landing",
+    "behavior": "Descends slowly with a deployed parachute",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 73,
+    "name": "Boat travel",
+    "behavior": "Travels on a miniature boat with simulated water",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 74,
+    "name": "Spaceship travel",
+    "behavior": "Boards a small futuristic spacecraft",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 75,
+    "name": "Swinging",
+    "behavior": "Swings across the desktop using a glowing energy rope",
+    "category": "Transportation",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 76,
+    "name": "Hologram projection",
+    "behavior": "Projects a rotating holographic planet",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 77,
+    "name": "Laser scanning",
+    "behavior": "Scans the surrounding area with harmless light effects",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 78,
+    "name": "Energy shield",
+    "behavior": "Generates a transparent energy shield",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 79,
+    "name": "Sci-fi target shooting",
+    "behavior": "Fires fictional light pulses at animated virtual targets",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 80,
+    "name": "Lightsaber performance",
+    "behavior": "Performs a cinematic energy-sword routine",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 81,
+    "name": "Self-repair",
+    "behavior": "Opens a panel and repairs itself with miniature tools",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 82,
+    "name": "Battery charging",
+    "behavior": "Connects to a futuristic charging station",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 83,
+    "name": "Solar charging",
+    "behavior": "Deploys miniature solar panels",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 84,
+    "name": "Space exploration",
+    "behavior": "Wears astronaut equipment and explores floating planets",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 85,
+    "name": "Anti-gravity floating",
+    "behavior": "Floats gently with subtle body adjustments",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 86,
+    "name": "Teleportation",
+    "behavior": "Dissolves into particles and reconstructs",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 87,
+    "name": "Portal travel",
+    "behavior": "Opens a glowing portal and walks through it",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 88,
+    "name": "Holographic typing",
+    "behavior": "Types on a floating futuristic keyboard",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 89,
+    "name": "Mechanical transformation",
+    "behavior": "Deploys armor and transforms into flight mode",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 90,
+    "name": "Galactic command mode",
+    "behavior": "Projects the complete Window Manager interface",
+    "category": "Futuristic",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 91,
+    "name": "Peekaboo",
+    "behavior": "Hides behind the screen edge and slowly peeks out",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 92,
+    "name": "Funny face",
+    "behavior": "Changes eyes and mouth into humorous expressions",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 93,
+    "name": "Cursor chasing",
+    "behavior": "Playfully follows the cursor without obstructing work",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 94,
+    "name": "Magic trick",
+    "behavior": "Produces a flower or star from a miniature hat",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 95,
+    "name": "Balloon floating",
+    "behavior": "Holds balloons and gently floats upward",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 96,
+    "name": "Bubble blowing",
+    "behavior": "Blows transparent animated bubbles",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 97,
+    "name": "Playing guitar",
+    "behavior": "Uses both hands to play a miniature guitar",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 98,
+    "name": "Singing",
+    "behavior": "Holds microphone with synchronized facial animation",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 99,
+    "name": "Celebrating",
+    "behavior": "Throws confetti and performs a victory dance",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  },
+  {
+    "id": 100,
+    "name": "Goodnight routine",
+    "behavior": "Waves, puts on a nightcap and slowly falls asleep",
+    "category": "Funny",
+    "status": "Not implemented",
+    "tested": false
+  }
+]
